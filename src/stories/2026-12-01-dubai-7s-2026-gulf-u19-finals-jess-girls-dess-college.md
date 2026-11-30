@@ -32,6 +32,4 @@ For many of the players, the occasion was worth as much as the scoreline. Glasha
 
 Congratulations to every school that took part across the weekend.
 
-*Results and coach and player comments first reported by [The National](https://www.thenationalnews.com/sport/2026/11/28/jess-add-dubai-sevens-success-to-their-rosslyn-park-glories-in-uk-with-crushing-u19-girls-win/). Read the full reports at thenationalnews.com.*
-
 *Photo: JESS Sport*
