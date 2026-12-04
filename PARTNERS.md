@@ -9,7 +9,7 @@
 | 2. Official partners | J20 Sports | Official Kit Partner | @j20sportsofficial | `j20-sports.webp` (supplied on white; white made transparent) |
 | 3. Supported by | The Overlord Academy | Partner | @theoverlordacademy | `the-overlord-academy.webp` (supplied white-on-black; used as a black-on-transparent version of the same artwork) |
 | 3. Supported by | Edfundo | Partner | @edfundo | `edfundo.webp` |
-| 3. Supported by | Dubai Marlins Aquatics | Partner | @dubaimarlinsaq | `dubai-marlins-aquatics.webp` (off-white background removed; links to Instagram until a website is supplied) |
+| 3. Supported by | Dubai Marlins Aquatics | Partner | @dubaimarlinsaq | `dubai-marlins-aquatics.webp` (off-white background removed; website set to the `/marlins/` partner offer page while the Term 2 offer runs, then back to Instagram or their own site) |
 
 Order within each tier is as listed. Websites: twedex.com, wsgevents.com, j20sports.com, theoverlordacademy.com, edfundo.com (note: https://www.edfundo.com fails, so the link uses https://edfundo.com).
 
@@ -33,6 +33,10 @@ Order within each tier is as listed. Websites: twedex.com, wsgevents.com, j20spo
 
 - Keep sponsors visually calm: no banner ads, no auto-rotating carousels, no pop-ups. Logos sit on white or the soft surface colour.
 - Sponsored content is always labelled as such and never disguised as a story.
+
+## Partner offer pages
+
+- `/marlins/` (`src/marlins.njk`): a standalone sponsored page for Dubai Marlins Aquatics' Term 2 learn-to-swim offer, with a step-by-step booking guide (images in `src/images/partners/marlins/`). It doesn't use the base layout: no site navigation or partner strip, just the GYS stripe, logo and a "Partner offer · sponsored" label, so it reads as an advert. It's `noindex`, not in the sitemap or menu, and is reached only from shared links and the Marlins partner link.
 
 ## Optional premium placements (not built yet, off by default)
 
