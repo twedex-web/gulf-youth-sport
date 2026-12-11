@@ -4,13 +4,13 @@ slug: "nas-dubai-madrid-football-tour-2026"
 date: 2026-12-11T13:00:00+04:00
 kicker: "Football"
 categories: ["Football", "Sports Travel"]
-standfirst: "Nord Anglia International School Dubai's footballers wrapped up the first term in Spain, with two fixtures against local opposition, a session with CD Leganés and a seat at one of the wildest La Liga games ever played."
+standfirst: "Nord Anglia International School Dubai's footballers wrapped up the first term in Spain, with three fixtures against local opposition, a session with CD Leganés and a seat at one of the wildest La Liga games ever played."
 image: "/images/uploads/nas-dubai-madrid-2026-cd-leganes-training.webp"
 imageAlt: "NAS Dubai players in black training kit warm up on the artificial pitch at CD Leganés in Madrid, under a cloudy autumn sky"
 metaDescription: "NAS Dubai ended term 1 on a Madrid football tour with TWEDEX: fixtures against local sides, CD Leganés training and Atlético v Real Betis live."
 ---
 
-There are worse ways to finish a term. Nord Anglia International School Dubai's boys' football squad swapped the classroom for Madrid this month, on a tour packed with matches, professional coaching and a night at the Riyadh Air Metropolitano that none of them will forget.
+There are worse ways to finish a term. Nord Anglia International School Dubai's boys' football squad returned home from Madrid today after six days packed with matches, professional coaching and a night at the Riyadh Air Metropolitano that none of them will forget.
 
 The tour, organised by TWEDEX, began with an early-morning flight from Dubai. Madrid's traffic shortened the first afternoon, but the squad still found time for a first look at the Riyadh Air Metropolitano, home of Atlético de Madrid. It would not be their last visit.
 
@@ -34,8 +34,8 @@ Then came the night the whole squad had been waiting for. Back at the Riyadh Air
 
 The next morning took the squad to CD Leganés for a training session that proved one of the highlights of the trip. A demanding academy coach pushed the players on intensity, technique and decision-making, and they rose to the challenge. The morning finished with a tour of the club's stadium, Estadio Municipal de Butarque.
 
-Tapas at a local mall and an afternoon of team building at Jumpyard followed, before an evening debrief at the hotel ahead of the final day: a training session at Atlético de Madrid and the last fixture of the tour.
+Tapas at a local mall and an afternoon of team building at Jumpyard followed, before an evening debrief at the hotel. The final day brought a training session at Atlético de Madrid and the last fixture of the tour, before the flight home to Dubai.
 
-Two hard-fought matches, a lesson from a professional academy and a front-row seat at La Liga history: a fitting way for NAS Dubai to bring the curtain down on term 1.
+Three fixtures, a lesson from a professional academy and a front-row seat at La Liga history: a fitting way for NAS Dubai to bring the curtain down on term 1.
 
 *Photo: TWEDEX*
