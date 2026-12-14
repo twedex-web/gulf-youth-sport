@@ -6,6 +6,8 @@ kicker: "Parents' Guide"
 categories: ["Parents' Guide", "Swimming"]
 standfirst: "Three weeks off school, the best weather of the year and a Term 2 fixture list around the corner. Here's how to keep young athletes active, rested and ready for January."
 seoTitle: "Active Winter Break Guide for UAE Families | Gulf Youth Sport"
+image: "/images/uploads/dubai-police-officers-club-athletics-track.webp"
+imageAlt: "A red running track and green infield under a clear blue sky, with the curved roof of the Dubai Police Officers Club stadium and city towers behind"
 metaDescription: "Five simple ways to keep young athletes active, rested and ready for Term 2 over the UAE winter school holiday."
 ---
 
